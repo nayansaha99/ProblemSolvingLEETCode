@@ -20,16 +20,16 @@ My goal is to strengthen my problem-solving skills, improve algorithmic thinking
 - Recursion & Backtracking
 - Dynamic Programming
 
-📂 Repository Structure
+## 📂 Repository Structure
 
+```text
 LeetCode/
-``
 ├── Arrays/
 ├── Strings/
 ├── Two-Pointers/
 ├── Stack/
 └── Dynamic-Programming/
-``
+```
 🎯 Goals
 
 - Solve problems consistently.
@@ -44,7 +44,7 @@ All solutions in this repository are primarily implemented using JavaScript.
 
 🔗 LeetCode Profile
 
-"Visit My LeetCode Profile" (YOUR_LEETCODE_PROFILE_URL)
+"Visit My LeetCode Profile"  https://leetcode.com/u/nayansahadip99/
 
 ---
 
