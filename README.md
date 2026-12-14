@@ -23,12 +23,13 @@ My goal is to strengthen my problem-solving skills, improve algorithmic thinking
 📂 Repository Structure
 
 LeetCode/
+``
 ├── Arrays/
 ├── Strings/
 ├── Two-Pointers/
 ├── Stack/
 └── Dynamic-Programming/
-
+``
 🎯 Goals
 
 - Solve problems consistently.
